@@ -1,0 +1,511 @@
+fileFormatVersion: 2
+guid: b28bc97d5372cc64dba8a0e1b8ed5aee
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Island_Thundercloud_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 929
+        width: 314
+        height: 325
+      alignment: 9
+      pivot: {x: 0.522293, y: 0.44923076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dacf66a3c59b430800000000000000
+      internalID: 3799169166569418118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_01
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 929
+        width: 313
+        height: 325
+      alignment: 9
+      pivot: {x: 0.50479233, y: 0.44923076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cba27c8f64b0010800000000000000
+      internalID: 1156095763657964635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_02
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 929
+        width: 313
+        height: 325
+      alignment: 9
+      pivot: {x: 0.48722044, y: 0.45076925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2dec8484c6ab370800000000000000
+      internalID: 8339096717744853751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_03
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 929
+        width: 314
+        height: 325
+      alignment: 9
+      pivot: {x: 0.4745223, y: 0.45076925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabccb8f6f9005f40800000000000000
+      internalID: 5715078883472886702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 594
+        width: 314
+        height: 335
+      alignment: 9
+      pivot: {x: 0.52866244, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6b7bc5da3ab97c0800000000000000
+      internalID: -4063474273791527260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_05
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 594
+        width: 313
+        height: 335
+      alignment: 9
+      pivot: {x: 0.50479233, y: 0.6029851}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793d51c404bce54d0800000000000000
+      internalID: -3143852012843183209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_06
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 594
+        width: 313
+        height: 335
+      alignment: 9
+      pivot: {x: 0.49041533, y: 0.5955224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5986a84e35d73b50800000000000000
+      internalID: 6572956644654090586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_07
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 594
+        width: 314
+        height: 335
+      alignment: 9
+      pivot: {x: 0.47292992, y: 0.59402984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba601447aaa323940800000000000000
+      internalID: 5274342617373542059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 314
+        height: 295
+      alignment: 9
+      pivot: {x: 0.5254777, y: 0.6745763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c5dd8fb7f0783e0800000000000000
+      internalID: -2051654080113320834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_09
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 299
+        width: 313
+        height: 295
+      alignment: 9
+      pivot: {x: 0.51277953, y: 0.6745763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7333f372c0e976a70800000000000000
+      internalID: 8820192170263655223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 299
+        width: 313
+        height: 295
+      alignment: 9
+      pivot: {x: 0.49361023, y: 0.6745763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4347d016ce41ab0800000000000000
+      internalID: -5038142181539040062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 299
+        width: 314
+        height: 295
+      alignment: 9
+      pivot: {x: 0.47611466, y: 0.6745763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd02e1e18e757b9a0800000000000000
+      internalID: -6217404106112360229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 314
+        height: 299
+      alignment: 9
+      pivot: {x: 0.52866244, y: 0.6688963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a4e6f588c637160800000000000000
+      internalID: 7022075576973150734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_13
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 0
+        width: 313
+        height: 299
+      alignment: 9
+      pivot: {x: 0.50319487, y: 0.6672241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e671ffd2b7e87030800000000000000
+      internalID: 3492796266473158374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313
+        height: 299
+      alignment: 9
+      pivot: {x: 0.4824281, y: 0.6588629}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88b7f6250d2a1fd0800000000000000
+      internalID: -2370532753705289588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Island_Thundercloud_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 314
+        height: 299
+      alignment: 9
+      pivot: {x: 0.46974522, y: 0.6571906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656692c7f99d8b9f0800000000000000
+      internalID: -452372483544619434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Island_Thundercloud_00: 3799169166569418118
+      Island_Thundercloud_01: 1156095763657964635
+      Island_Thundercloud_02: 8339096717744853751
+      Island_Thundercloud_03: 5715078883472886702
+      Island_Thundercloud_04: -4063474273791527260
+      Island_Thundercloud_05: -3143852012843183209
+      Island_Thundercloud_06: 6572956644654090586
+      Island_Thundercloud_07: 5274342617373542059
+      Island_Thundercloud_08: -2051654080113320834
+      Island_Thundercloud_09: 8820192170263655223
+      Island_Thundercloud_10: -5038142181539040062
+      Island_Thundercloud_11: -6217404106112360229
+      Island_Thundercloud_12: 7022075576973150734
+      Island_Thundercloud_13: 3492796266473158374
+      Island_Thundercloud_14: -2370532753705289588
+      Island_Thundercloud_15: -452372483544619434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

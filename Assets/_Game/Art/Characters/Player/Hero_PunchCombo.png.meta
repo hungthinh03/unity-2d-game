@@ -1,0 +1,419 @@
+fileFormatVersion: 2
+guid: f6c4edd404352a94cb7540edbf5b488b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 199.0625
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PunchCombo_00
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 736
+        width: 280
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5191635, y: 0.00625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a0f70d95dfb25e0800000000000000
+      internalID: -1933173052833592782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_01
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 735
+        width: 316
+        height: 322
+      alignment: 9
+      pivot: {x: 0.48503423, y: 0.0062111802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fa1c2307078a470800000000000000
+      internalID: 8406092331677232977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_02
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 735
+        width: 319
+        height: 325
+      alignment: 9
+      pivot: {x: 0.51419246, y: 0.006153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba6f28af0521c9d0800000000000000
+      internalID: -2755880747797615942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_03
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 735
+        width: 320
+        height: 323
+      alignment: 9
+      pivot: {x: 0.6080383, y: 0.0061919503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0cf571b157a9a00800000000000000
+      internalID: 764051846009438413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_04
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 382
+        width: 297
+        height: 322
+      alignment: 9
+      pivot: {x: 0.56973356, y: 0.0062111802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45446e2c445646d0800000000000000
+      internalID: -3006623015050656437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_05
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 382
+        width: 326
+        height: 329
+      alignment: 9
+      pivot: {x: 0.46934444, y: 0.0060790274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e87a7e5b65427420800000000000000
+      internalID: 2626237860159322343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_06
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 383
+        width: 349
+        height: 330
+      alignment: 9
+      pivot: {x: 0.4967377, y: 0.006060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1122523f71d504ac0800000000000000
+      internalID: -3872993322093698543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_07
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 381
+        width: 338
+        height: 331
+      alignment: 9
+      pivot: {x: 0.5850718, y: 0.006042296}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c57f00750c096960800000000000000
+      internalID: 7595615464031483334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_08
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 23
+        width: 291
+        height: 303
+      alignment: 9
+      pivot: {x: 0.55662924, y: 0.0066006603}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f319b0f55fa6217e0800000000000000
+      internalID: -1796255699273281217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_09
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 22
+        width: 330
+        height: 332
+      alignment: 9
+      pivot: {x: 0.4616938, y: 0.006024096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec6974952f3fcaf0800000000000000
+      internalID: -374010813411136274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_10
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 23
+        width: 319
+        height: 357
+      alignment: 9
+      pivot: {x: 0.498009, y: 0.005602241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84292174ea2ee5420800000000000000
+      internalID: 2620781271320793672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PunchCombo_11
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 24
+        width: 298
+        height: 322
+      alignment: 9
+      pivot: {x: 0.5442923, y: 0.0062111802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361158d829d79c540800000000000000
+      internalID: 5028688527328874851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PunchCombo_00: -1933173052833592782
+      PunchCombo_01: 8406092331677232977
+      PunchCombo_02: -2755880747797615942
+      PunchCombo_03: 764051846009438413
+      PunchCombo_04: -3006623015050656437
+      PunchCombo_05: 2626237860159322343
+      PunchCombo_06: -3872993322093698543
+      PunchCombo_07: 7595615464031483334
+      PunchCombo_08: -1796255699273281217
+      PunchCombo_09: -374010813411136274
+      PunchCombo_10: 2620781271320793672
+      PunchCombo_11: 5028688527328874851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,634 @@
+{
+  "width": 1672,
+  "height": 941,
+  "background": "Background_Clean.png",
+  "atlases": [
+    {
+      "frames": [
+        {
+          "height": 455,
+          "x": 122,
+          "y": 44,
+          "width": 358
+        },
+        {
+          "height": 452,
+          "x": 607,
+          "y": 46,
+          "width": 352
+        },
+        {
+          "height": 453,
+          "x": 1095,
+          "y": 46,
+          "width": 351
+        },
+        {
+          "height": 457,
+          "x": 120,
+          "y": 534,
+          "width": 360
+        },
+        {
+          "height": 452,
+          "x": 607,
+          "y": 538,
+          "width": 354
+        },
+        {
+          "height": 456,
+          "x": 1098,
+          "y": 536,
+          "width": 358
+        }
+      ],
+      "height": 1024,
+      "file": "Hero_IdleSip_6.png",
+      "width": 1536
+    },
+    {
+      "frames": [
+        {
+          "height": 225,
+          "x": 28,
+          "y": 94,
+          "width": 283
+        },
+        {
+          "height": 235,
+          "x": 342,
+          "y": 85,
+          "width": 280
+        },
+        {
+          "height": 226,
+          "x": 653,
+          "y": 94,
+          "width": 284
+        },
+        {
+          "height": 226,
+          "x": 965,
+          "y": 94,
+          "width": 281
+        },
+        {
+          "height": 153,
+          "x": 24,
+          "y": 442,
+          "width": 290
+        },
+        {
+          "height": 168,
+          "x": 335,
+          "y": 428,
+          "width": 291
+        },
+        {
+          "height": 153,
+          "x": 647,
+          "y": 442,
+          "width": 292
+        },
+        {
+          "height": 154,
+          "x": 961,
+          "y": 441,
+          "width": 291
+        },
+        {
+          "height": 207,
+          "x": 22,
+          "y": 683,
+          "width": 276
+        },
+        {
+          "height": 219,
+          "x": 334,
+          "y": 686,
+          "width": 276
+        },
+        {
+          "height": 212,
+          "x": 651,
+          "y": 679,
+          "width": 279
+        },
+        {
+          "height": 207,
+          "x": 962,
+          "y": 683,
+          "width": 273
+        },
+        {
+          "height": 268,
+          "x": 48,
+          "y": 942,
+          "width": 209
+        },
+        {
+          "height": 263,
+          "x": 362,
+          "y": 947,
+          "width": 199
+        },
+        {
+          "height": 272,
+          "x": 667,
+          "y": 938,
+          "width": 220
+        },
+        {
+          "height": 271,
+          "x": 989,
+          "y": 939,
+          "width": 210
+        }
+      ],
+      "height": 1254,
+      "file": "Animals_Idle_16.png",
+      "width": 1254
+    },
+    {
+      "frames": [
+        {
+          "height": 347,
+          "x": 78,
+          "y": 89,
+          "width": 277
+        },
+        {
+          "height": 401,
+          "x": 505,
+          "y": 35,
+          "width": 256
+        },
+        {
+          "height": 321,
+          "x": 913,
+          "y": 114,
+          "width": 281
+        },
+        {
+          "height": 342,
+          "x": 1363,
+          "y": 93,
+          "width": 240
+        },
+        {
+          "height": 354,
+          "x": 110,
+          "y": 541,
+          "width": 246
+        },
+        {
+          "height": 392,
+          "x": 524,
+          "y": 504,
+          "width": 228
+        },
+        {
+          "height": 359,
+          "x": 946,
+          "y": 536,
+          "width": 230
+        },
+        {
+          "height": 365,
+          "x": 1389,
+          "y": 529,
+          "width": 181
+        }
+      ],
+      "height": 941,
+      "file": "Fire_Steam_8.png",
+      "width": 1672
+    },
+    {
+      "frames": [
+        {
+          "height": 1423,
+          "x": 278,
+          "y": 60,
+          "width": 513
+        }
+      ],
+      "height": 1536,
+      "file": "Shepherd_Crook.png",
+      "width": 1024
+    }
+  ],
+  "layers": [
+    {
+      "name": "VillageSmokeA",
+      "atlas": 2,
+      "x": 1456,
+      "y": 467,
+      "height": 94,
+      "opacity": 0.36,
+      "phase": 2,
+      "flip": false,
+      "breath": 0.04,
+      "breathPeriod": 3.8,
+      "sway": 3.5,
+      "blend": true,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 4,
+          "duration": 2.2
+        },
+        {
+          "frame": 5,
+          "duration": 2.4
+        },
+        {
+          "frame": 6,
+          "duration": 2.2
+        },
+        {
+          "frame": 7,
+          "duration": 2.4
+        }
+      ]
+    },
+    {
+      "name": "VillageSmokeB",
+      "atlas": 2,
+      "x": 1565,
+      "y": 491,
+      "height": 80,
+      "opacity": 0.32,
+      "phase": 5,
+      "flip": false,
+      "breath": 0.04,
+      "breathPeriod": 4.2,
+      "sway": 3.0,
+      "blend": true,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 4,
+          "duration": 2.5
+        },
+        {
+          "frame": 5,
+          "duration": 2.4
+        },
+        {
+          "frame": 6,
+          "duration": 2.7
+        },
+        {
+          "frame": 7,
+          "duration": 2.2
+        }
+      ]
+    },
+    {
+      "name": "Crook",
+      "atlas": 3,
+      "x": 256,
+      "y": 790,
+      "height": 315,
+      "opacity": 1,
+      "phase": 0,
+      "flip": false,
+      "breath": 0,
+      "breathPeriod": 4,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 0,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "name": "Hero",
+      "atlas": 0,
+      "x": 416,
+      "y": 790,
+      "height": 360,
+      "opacity": 1,
+      "phase": 0,
+      "flip": false,
+      "breath": 0.003,
+      "breathPeriod": 4.6,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 0,
+          "duration": 3.8
+        },
+        {
+          "frame": 1,
+          "duration": 0.1
+        },
+        {
+          "frame": 2,
+          "duration": 0.13
+        },
+        {
+          "frame": 1,
+          "duration": 0.1
+        },
+        {
+          "frame": 0,
+          "duration": 2.8
+        },
+        {
+          "frame": 3,
+          "duration": 0.4
+        },
+        {
+          "frame": 4,
+          "duration": 1.1
+        },
+        {
+          "frame": 3,
+          "duration": 0.4
+        },
+        {
+          "frame": 5,
+          "duration": 0.5
+        },
+        {
+          "frame": 0,
+          "duration": 1.2
+        }
+      ]
+    },
+    {
+      "name": "SleepingSheep",
+      "atlas": 1,
+      "x": 198,
+      "y": 790,
+      "height": 130,
+      "opacity": 1,
+      "phase": 1.4,
+      "flip": false,
+      "breath": 0.012,
+      "breathPeriod": 4.8,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 4,
+          "duration": 1.8
+        },
+        {
+          "frame": 5,
+          "duration": 1.7
+        },
+        {
+          "frame": 4,
+          "duration": 2.3
+        },
+        {
+          "frame": 6,
+          "duration": 0.3
+        },
+        {
+          "frame": 4,
+          "duration": 1.9
+        },
+        {
+          "frame": 7,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "name": "GrazingSheep",
+      "atlas": 1,
+      "x": 810,
+      "y": 829,
+      "height": 140,
+      "opacity": 1,
+      "phase": 2.2,
+      "flip": true,
+      "breath": 0.004,
+      "breathPeriod": 4.1,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 8,
+          "duration": 1.7
+        },
+        {
+          "frame": 9,
+          "duration": 0.35
+        },
+        {
+          "frame": 8,
+          "duration": 0.8
+        },
+        {
+          "frame": 9,
+          "duration": 0.4
+        },
+        {
+          "frame": 10,
+          "duration": 1.6
+        },
+        {
+          "frame": 8,
+          "duration": 1.9
+        },
+        {
+          "frame": 11,
+          "duration": 1.4
+        }
+      ]
+    },
+    {
+      "name": "StandingSheep",
+      "atlas": 1,
+      "x": 1055,
+      "y": 813,
+      "height": 140,
+      "opacity": 1,
+      "phase": 4,
+      "flip": false,
+      "breath": 0.006,
+      "breathPeriod": 4.4,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 0,
+          "duration": 2.1
+        },
+        {
+          "frame": 1,
+          "duration": 1.4
+        },
+        {
+          "frame": 0,
+          "duration": 2.8
+        },
+        {
+          "frame": 2,
+          "duration": 0.2
+        },
+        {
+          "frame": 3,
+          "duration": 1.8
+        }
+      ]
+    },
+    {
+      "name": "Owl",
+      "atlas": 1,
+      "x": 253,
+      "y": 288,
+      "height": 124,
+      "opacity": 1,
+      "phase": 1,
+      "flip": false,
+      "breath": 0.003,
+      "breathPeriod": 3.6,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 12,
+          "duration": 4.4
+        },
+        {
+          "frame": 13,
+          "duration": 0.11
+        },
+        {
+          "frame": 14,
+          "duration": 0.15
+        },
+        {
+          "frame": 13,
+          "duration": 0.11
+        },
+        {
+          "frame": 15,
+          "duration": 2.3
+        },
+        {
+          "frame": 12,
+          "duration": 2.1
+        }
+      ]
+    },
+    {
+      "name": "TitleSheep",
+      "atlas": 1,
+      "x": 963,
+      "y": 154,
+      "height": 61,
+      "opacity": 1,
+      "phase": 3,
+      "flip": true,
+      "breath": 0.007,
+      "breathPeriod": 4.9,
+      "sway": 0,
+      "blend": false,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 0,
+          "duration": 5
+        },
+        {
+          "frame": 2,
+          "duration": 0.18
+        },
+        {
+          "frame": 0,
+          "duration": 2
+        },
+        {
+          "frame": 1,
+          "duration": 1.8
+        },
+        {
+          "frame": 3,
+          "duration": 2.5
+        }
+      ]
+    },
+    {
+      "name": "Fire",
+      "atlas": 2,
+      "x": 589,
+      "y": 799,
+      "height": 164,
+      "opacity": 1,
+      "phase": 0,
+      "flip": false,
+      "breath": 0.025,
+      "breathPeriod": 0.7,
+      "sway": 0,
+      "blend": true,
+      "followHero": false,
+      "keys": [
+        {
+          "frame": 0,
+          "duration": 0.19
+        },
+        {
+          "frame": 1,
+          "duration": 0.15
+        },
+        {
+          "frame": 2,
+          "duration": 0.18
+        },
+        {
+          "frame": 3,
+          "duration": 0.17
+        }
+      ]
+    },
+    {
+      "name": "MugSteam",
+      "atlas": 2,
+      "x": 452,
+      "y": 591,
+      "height": 97,
+      "opacity": 0.36,
+      "phase": 0,
+      "flip": false,
+      "breath": 0,
+      "breathPeriod": 4,
+      "sway": 2,
+      "blend": true,
+      "followHero": true,
+      "keys": [
+        {
+          "frame": 4,
+          "duration": 0.75
+        },
+        {
+          "frame": 5,
+          "duration": 0.85
+        },
+        {
+          "frame": 6,
+          "duration": 0.8
+        },
+        {
+          "frame": 7,
+          "duration": 0.9
+        }
+      ]
+    }
+  ]
+}

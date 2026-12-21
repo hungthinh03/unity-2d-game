@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5562ac628572cc743af862149e72bb26, type: 3}
+  m_Name: SharedArtCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::NordicPlatformer.UI.SharedArtCatalog
+  panel: {fileID: 21300000, guid: c48c0a04441a51c449556d735910bade, type: 3}
+  primaryButton: {fileID: 21300000, guid: 78480b5431a5ab143ac349651fda12e4, type: 3}
+  secondaryButton: {fileID: 21300000, guid: cc9906781f8e3b94484ed71e2e7c1e20, type: 3}
+  back: {fileID: 0}
+  journal: {fileID: 0}
+  settings: {fileID: 21300000, guid: 5fb3e6eafca581142afc75361655a6ed, type: 3}
+  pause: {fileID: 21300000, guid: 777dc3a90bdc7104eaab9991218cdb0d, type: 3}
+  restart: {fileID: 21300000, guid: 60f825b287173984fb91e671471e6787, type: 3}
+  close: {fileID: 21300000, guid: 0894a819d24e4a94b821373be30a39e0, type: 3}
+  volume: {fileID: 21300000, guid: d4ba5b3e299040542b6deb223a5a7d94, type: 3}
+  muted: {fileID: 21300000, guid: 271b39b5019c3fa438473748edb34216, type: 3}
+  play: {fileID: 0}
+  regularCoin: {fileID: -7811694526802757174, guid: a369802210ef74d41b38d0724beb54ef, type: 3}
+  secretCoin: {fileID: 21300000, guid: 4fbae3c754520384785aba41dabb5bbe, type: 3}

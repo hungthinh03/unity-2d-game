@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Player
+  - Ground
+  - Hazard
+  - Collectible
+  - GameplayTrigger
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - DebugGrayscale
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sky
+    uniqueID: 190010001
+    locked: 0
+  - name: BackgroundFar
+    uniqueID: 1455821610
+    locked: 0
+  - name: BG_Far
+    uniqueID: 190010003
+    locked: 0
+  - name: BackgroundMid
+    uniqueID: 1532502359
+    locked: 0
+  - name: BG_Mid
+    uniqueID: 190010005
+    locked: 0
+  - name: BG_Near
+    uniqueID: 190010006
+    locked: 0
+  - name: Ground
+    uniqueID: 1459976061
+    locked: 0
+  - name: Deco
+    uniqueID: 190010008
+    locked: 0
+  - name: Actors
+    uniqueID: 1974534108
+    locked: 0
+  - name: Player
+    uniqueID: 190010010
+    locked: 0
+  - name: Ground_Front
+    uniqueID: 190010011
+    locked: 0
+  - name: Effects
+    uniqueID: 1767960541
+    locked: 0
+  - name: FX
+    uniqueID: 190010013
+    locked: 0
+  - name: Foreground
+    uniqueID: 1736860821
+    locked: 0
+  - name: FG
+    uniqueID: 190010015
+    locked: 0
+  - name: UI
+    uniqueID: 190010016
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7
+  m_MigratedRenderPipelines: []

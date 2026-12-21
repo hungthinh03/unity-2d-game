@@ -1,0 +1,603 @@
+fileFormatVersion: 2
+guid: 9206c063ddce8ea4c9dc04e60e3b769a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 112
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Respawn_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 686
+        width: 320
+        height: 338
+      alignment: 9
+      pivot: {x: 0.546875, y: 0.17159763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1127002ac7a181fa0800000000000000
+      internalID: -5829880595034901999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_01
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 686
+        width: 306
+        height: 338
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17159763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aae78f6cc712c40800000000000000
+      internalID: 5485803015128394397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_02
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 686
+        width: 310
+        height: 338
+      alignment: 9
+      pivot: {x: 0.4903226, y: 0.17159763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16ab2e82f3b99360800000000000000
+      internalID: 7176965335540278811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 686
+        width: 304
+        height: 338
+      alignment: 9
+      pivot: {x: 0.4473684, y: 0.17159763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45ca1dc64e1dc0b0800000000000000
+      internalID: -5706871863370922677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_04
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 686
+        width: 296
+        height: 338
+      alignment: 9
+      pivot: {x: 0.4560811, y: 0.17159763}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6c11e10f1a9ef30800000000000000
+      internalID: 4605390146631747319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 443
+        width: 320
+        height: 243
+      alignment: 9
+      pivot: {x: 0.546875, y: 0.23868313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b934c3e150e40efa0800000000000000
+      internalID: -5773528938399906917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_06
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 443
+        width: 306
+        height: 243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23868313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7587b4b3268c56cb0800000000000000
+      internalID: -4871267097704171433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_07
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 443
+        width: 310
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4903226, y: 0.23868313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df4ea1ce61fa1da0800000000000000
+      internalID: -5973196497755418664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_08
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 443
+        width: 304
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4473684, y: 0.23868313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43c2fdab87931cc0800000000000000
+      internalID: -3741480239240133810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_09
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 443
+        width: 296
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4560811, y: 0.23868313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069051cdf3db2960800000000000000
+      internalID: 7578383884804462082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 209
+        width: 320
+        height: 234
+      alignment: 9
+      pivot: {x: 0.546875, y: 0.2777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2009fa471ba907650800000000000000
+      internalID: 6228648371610947586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 209
+        width: 306
+        height: 234
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc3e3fdc14c804a0800000000000000
+      internalID: -6626831223392158528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_12
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 209
+        width: 310
+        height: 234
+      alignment: 9
+      pivot: {x: 0.4903226, y: 0.2777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a189322d8a6fc3a0800000000000000
+      internalID: -6642973770951065184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_13
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 209
+        width: 304
+        height: 234
+      alignment: 9
+      pivot: {x: 0.4473684, y: 0.2777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7744609a09a40730800000000000000
+      internalID: 3964479434830137213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_14
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 209
+        width: 296
+        height: 234
+      alignment: 9
+      pivot: {x: 0.4560811, y: 0.2777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83766b83378aa6b40800000000000000
+      internalID: 5434341113202108216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 209
+      alignment: 9
+      pivot: {x: 0.546875, y: 0.32057416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d0d04ded0a73110800000000000000
+      internalID: 1240637101264669960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_16
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 306
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32057416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3215ba4fc299f0b40800000000000000
+      internalID: 5408710095857733923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_17
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 0
+        width: 310
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4903226, y: 0.32057416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113511ada678be400800000000000000
+      internalID: 354525888673567505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_18
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 304
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4473684, y: 0.32057416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245c29bc36c99c800800000000000000
+      internalID: 633209175053354306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Respawn_19
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 296
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4560811, y: 0.32057416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55b6a240d4b80e20800000000000000
+      internalID: 3317099932122789212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Respawn_00: -5829880595034901999
+      Respawn_01: 5485803015128394397
+      Respawn_02: 7176965335540278811
+      Respawn_03: -5706871863370922677
+      Respawn_04: 4605390146631747319
+      Respawn_05: -5773528938399906917
+      Respawn_06: -4871267097704171433
+      Respawn_07: -5973196497755418664
+      Respawn_08: -3741480239240133810
+      Respawn_09: 7578383884804462082
+      Respawn_10: 6228648371610947586
+      Respawn_11: -6626831223392158528
+      Respawn_12: -6642973770951065184
+      Respawn_13: 3964479434830137213
+      Respawn_14: 5434341113202108216
+      Respawn_15: 1240637101264669960
+      Respawn_16: 5408710095857733923
+      Respawn_17: 354525888673567505
+      Respawn_18: 633209175053354306
+      Respawn_19: 3317099932122789212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

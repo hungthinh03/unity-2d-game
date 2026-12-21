@@ -1,0 +1,419 @@
+fileFormatVersion: 2
+guid: 0a9d7c758dd5d2c4cb001b50a3c51289
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 209.53125
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Locomotion_00
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 726
+        width: 291
+        height: 340
+      alignment: 9
+      pivot: {x: 0.5531248, y: 0.005882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3c3ad46ba8123a0800000000000000
+      internalID: -6691915055704587353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_01
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 726
+        width: 285
+        height: 340
+      alignment: 9
+      pivot: {x: 0.54146945, y: 0.005882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6898c149dbc9e10800000000000000
+      internalID: 2205846361336284860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_02
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 727
+        width: 292
+        height: 340
+      alignment: 9
+      pivot: {x: 0.54849786, y: 0.005882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20faf4f1b5c029fd0800000000000000
+      internalID: -2336791671144993022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_03
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 727
+        width: 281
+        height: 337
+      alignment: 9
+      pivot: {x: 0.5491852, y: 0.005934718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc9940e8add54430800000000000000
+      internalID: 3766660380752452826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_04
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 381
+        width: 302
+        height: 319
+      alignment: 9
+      pivot: {x: 0.5235184, y: 0.0062695923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04a6d4bf04e7ab00800000000000000
+      internalID: 839890611637494796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_05
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 381
+        width: 324
+        height: 330
+      alignment: 9
+      pivot: {x: 0.55763453, y: 0.006060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afec5623d8e19340800000000000000
+      internalID: 4868928665743585185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_06
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 383
+        width: 334
+        height: 329
+      alignment: 9
+      pivot: {x: 0.4953566, y: 0.0060790274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3edd70ec9cd1b6c0800000000000000
+      internalID: -4129276816982680004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_07
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 392
+        width: 341
+        height: 308
+      alignment: 9
+      pivot: {x: 0.58380646, y: 0.0064935065}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbbd3c84296083c0800000000000000
+      internalID: -4359368833602045008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_08
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 51
+        width: 322
+        height: 320
+      alignment: 9
+      pivot: {x: 0.6048399, y: 0.00625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e65bf9dc4734cc0800000000000000
+      internalID: -3728007640036053419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_09
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 29
+        width: 317
+        height: 342
+      alignment: 9
+      pivot: {x: 0.5987485, y: 0.0058479533}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bbed1b913a63540800000000000000
+      internalID: 4987352968113077081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_10
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 37
+        width: 307
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5279931, y: 0.006369427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae0865092b1f2410800000000000000
+      internalID: 1454411067662274216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locomotion_11
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 39
+        width: 284
+        height: 335
+      alignment: 9
+      pivot: {x: 0.56739485, y: 0.0059701493}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1386952b6135a670800000000000000
+      internalID: 8549293803894637343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Locomotion_00: -6691915055704587353
+      Locomotion_01: 2205846361336284860
+      Locomotion_02: -2336791671144993022
+      Locomotion_03: 3766660380752452826
+      Locomotion_04: 839890611637494796
+      Locomotion_05: 4868928665743585185
+      Locomotion_06: -4129276816982680004
+      Locomotion_07: -4359368833602045008
+      Locomotion_08: -3728007640036053419
+      Locomotion_09: 4987352968113077081
+      Locomotion_10: 1454411067662274216
+      Locomotion_11: 8549293803894637343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

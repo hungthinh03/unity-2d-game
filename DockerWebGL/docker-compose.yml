@@ -1,0 +1,8 @@
+services:
+  nordic-game:
+    build: .
+    image: nordic-game-webgl:latest
+    container_name: nordic-game-webgl
+    ports:
+      - "8080:80"
+    restart: unless-stopped

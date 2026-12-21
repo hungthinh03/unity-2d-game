@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Stage03_TempleOfTwoSeals
+  m_Shader: {fileID: 4800000, guid: c23bc776fa397464293c02cc57efd4ab, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Panel0:
+        m_Texture: {fileID: 2800000, guid: ad0b6c5e22967974094b948b36ef3f24, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Panel1:
+        m_Texture: {fileID: 2800000, guid: 27a4f6b1aa5ee334d9e1f23c34a564de, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Panel2:
+        m_Texture: {fileID: 2800000, guid: c9ccba1467937154183b0c37182e8999, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Panel3:
+        m_Texture: {fileID: 2800000, guid: f451ed8ecb0dd77448ac1a7bb1199080, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Panel4:
+        m_Texture: {fileID: 2800000, guid: cbe383ffbe056644ba2f25273af694c8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Panel5:
+        m_Texture: {fileID: 2800000, guid: 9e2111a9d0a297a478d8db6aa2a9e7e1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Overlap: 0.2
+    m_Colors:
+    - _ChasmColor: {r: 0.055, g: 0.08, b: 0.12, a: 1}
+    - _RouteGap0: {r: 2, g: 4, b: 0.2, a: 1}
+    - _RouteGap1: {r: 10, g: 12, b: 0.2, a: 1}
+    - _RouteGap2: {r: 22, g: 24, b: 0.2, a: 1}
+    - _RouteGap3: {r: 37, g: 42, b: 0.65, a: 1}
+    - _RouteGap4: {r: 50, g: 53, b: 0.65, a: 1}
+    - _ViewX: {r: 0, g: 1, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
